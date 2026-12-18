@@ -6,5 +6,7 @@
   "notes": "Sending to a computer that blocks incoming connections (e.g. PC to Mac) now works: that computer collects the transfer itself.",
   "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.6.0/mango-testing-1.6.0.dmg",
   "sha256": "9631dad380d974bbb103938f617ad8353dad44d86bcbb57238008fb928ba7eeb",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.6.0"
+  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.6.0",
+  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.6.0/mango-testing-1.6.0-windows-setup.exe",
+  "windowsSha256": "638b91e08e08339240b667eed88d54ae46f8a7dcc6394b24cee9c91c73f2ad38"
 }
