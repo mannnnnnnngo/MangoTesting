@@ -1,12 +1,10 @@
 {
-  "version": "1.5.7",
-  "build": 10507,
-  "publishedAt": "2026-11-18",
+  "version": "1.6.0",
+  "build": 10600,
+  "publishedAt": "2026-12-18",
   "minimumSystemVersion": "11.0",
-  "notes": "A definition with several meanings (like bad; wrong; hate) now accepts any one of them as correct.",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.5.7/mango-testing-1.5.7.dmg",
-  "sha256": "ab0ea3c9f8aa189b06ee50aa71d24aeea2c70f10d3aea19a31b3b26f08f607a5",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.5.7",
-  "windowsDownloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.5.7/mango-testing-1.5.7-windows-setup.exe",
-  "windowsSha256": "8e4ddd1707244add7ba5e547959276f95dd679f8bef6bb20d48938bf3f4b9891"
+  "notes": "Sending to a computer that blocks incoming connections (e.g. PC to Mac) now works: that computer collects the transfer itself.",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.6.0/mango-testing-1.6.0.dmg",
+  "sha256": "9631dad380d974bbb103938f617ad8353dad44d86bcbb57238008fb928ba7eeb",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.6.0"
 }
