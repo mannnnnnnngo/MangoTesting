@@ -1,10 +1,10 @@
 {
-  "version": "1.7.1",
-  "build": 10701,
+  "version": "1.7.2",
+  "build": 10702,
   "publishedAt": "2026-12-20",
   "minimumSystemVersion": "11.0",
-  "notes": "Fixes Mango Testing not starting after the 1.7.0 update.",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.7.1/mango-testing-1.7.1.dmg",
-  "sha256": "81bc2f867b642f704d3a0e90bcf63b776f7e2df0aa3b349e93598f49b1382212",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.7.1"
+  "notes": "Words with two (or more) definitions now get one answer box per definition in Definition mode \u2014 fill them in any order.",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.7.2/mango-testing-1.7.2.dmg",
+  "sha256": "ff2641081f96b0a8608c905d2b69b018225b4f557bb18a964e4041288f99e9a1",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.7.2"
 }
