@@ -1,10 +1,10 @@
 {
-  "version": "1.7.2",
-  "build": 10702,
+  "version": "1.8.0",
+  "build": 10800,
   "publishedAt": "2026-12-20",
   "minimumSystemVersion": "11.0",
-  "notes": "Words with two (or more) definitions now get one answer box per definition in Definition mode \u2014 fill them in any order.",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.7.2/mango-testing-1.7.2.dmg",
-  "sha256": "ff2641081f96b0a8608c905d2b69b018225b4f557bb18a964e4041288f99e9a1",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.7.2"
+  "notes": "- results show which words were wrong\n- release 1.7.2\n- two answer boxes for two definitions\n- release 1.7.1\n- release.sh ssl roots\n- fix empty venv build\n- release 1.7.0\n- multiple definitions per word\n- release 1.6.0\n- Share: when the receiver drops incoming connections, park the offer and let it pull it (relay), with the answer posted back; beacons only list private addresses\n- release 1.5.7\n- Grading: a definition with several meanings (bad; wrong; hate) accepts any one of them\n- release 1.5.6\n- release 1.5.5\n- Updater: a version with no build for this computer isn't offered (its button did nothing); one download at a time, each with its own temp file\n- release 1.5.4\n- Word import keeps everything before the first colon as the word (dashes, commas, any characters); Enter on the results page starts one more test\n- Word import: everything before the first colon is the word (dashes, commas, any characters), so 'co-, con-: with; together' adds 'co-, con-'; without a colon, a tab or a spaced dash\n- feed: Windows installer for 1.5.3\n- release 1.5.3",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.8.0/mango-testing-1.8.0.dmg",
+  "sha256": "4b275fecfdb5587d7fe1946209c824195445d197b7a20a8810ca4b21ea0e1ad1",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.8.0"
 }
