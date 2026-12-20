@@ -1,10 +1,10 @@
 {
-  "version": "1.7.0",
-  "build": 10700,
+  "version": "1.7.1",
+  "build": 10701,
   "publishedAt": "2026-12-20",
   "minimumSystemVersion": "11.0",
-  "notes": "A word can now have more than one definition: add them with \"word: first | second\", put the same word on two lines, or press + Add definition when editing. Tests accept any one of them.",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.7.0/mango-testing-1.7.0.dmg",
-  "sha256": "5e00cbed1812dd4d676526175c4d05da27cf53b1292b840c168bd6834cb9ff07",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.7.0"
+  "notes": "Fixes Mango Testing not starting after the 1.7.0 update.",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.7.1/mango-testing-1.7.1.dmg",
+  "sha256": "81bc2f867b642f704d3a0e90bcf63b776f7e2df0aa3b349e93598f49b1382212",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.7.1"
 }
