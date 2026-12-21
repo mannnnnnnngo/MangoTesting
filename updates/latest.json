@@ -1,10 +1,10 @@
 {
-  "version": "1.9.0",
-  "build": 10900,
+  "version": "1.9.1",
+  "build": 10901,
   "publishedAt": "2026-12-21",
   "minimumSystemVersion": "11.0",
-  "notes": "AI marking: when a definition you type doesn't match your saved words, a small AI model built into the app checks whether it means the same thing and marks it right (shown with an AI badge). Runs on your computer, nothing is sent anywhere. Turn it off in Settings > General.",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.9.0/mango-testing-1.9.0.dmg",
-  "sha256": "0a2c7ae2c9da50fa21458728bf7552067b5ecbd8ac996148027486a1b8df979c",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.9.0"
+  "notes": "Fixes a slow Submit after updating to 1.9.0: marking no longer waits for the AI to load, a test is saved only once even if Submit is pressed again, and the button shows Marking\u2026 while it works.",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.9.1/mango-testing-1.9.1.dmg",
+  "sha256": "666a868d1e1fc47e7553540debba67596608fcce387b4e263b7e3e7bdd475bc8",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.9.1"
 }
