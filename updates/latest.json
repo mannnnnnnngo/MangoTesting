@@ -1,10 +1,10 @@
 {
-  "version": "1.9.3",
-  "build": 10903,
-  "publishedAt": "2026-12-21",
+  "version": "1.10.0",
+  "build": 11000,
+  "publishedAt": "2026-12-24",
   "minimumSystemVersion": "11.0",
-  "notes": "- AI marking now reads Korean answers (\uc0c1\uc1c4\ud558\ub2e4 for offset, \ucc28\uac00\uc6b4 for cold) with an offline Korean-English dictionary\n- AI marking reads past typos (celescial)\n- The first test after opening waits for the AI instead of skipping it",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.9.3/mango-testing-1.9.3.dmg",
-  "sha256": "e8912810f5c8ceaecc4c643d0d9916f8d76d1ac74e724e448dccf8e56304e6ac",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.9.3"
+  "notes": "- Make a word list from a file: choose a PDF (like a vocaBoost study batch), .txt, .csv or .tsv, and pick whether it becomes a new group\n- Memory flashcards: cards marked Not sure come back after the rest until you know them all. You can still skip at any time\n- Long lists no longer lose the test when you press Submit",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoTesting/releases/download/v1.10.0/mango-testing-1.10.0.dmg",
+  "sha256": "ae7f2f6f3130dbdafb1aac40550e2011db7eb3d66ebbf796a9616298816e62c1",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoTesting/releases/tag/v1.10.0"
 }
